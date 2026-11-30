@@ -1,0 +1,19 @@
+# Server logins: never commit
+dashboard/servers.json
+
+# Dashboard output
+*.csv
+!profiles/*.csv
+*_events.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+[
+  {"hostname": "192.0.2.11", "username": "labuser", "password": "change-me"},
+  {"hostname": "192.0.2.12", "username": "labuser", "password": "change-me"},
+  {"hostname": "192.0.2.13", "username": "labuser", "password": "change-me"},
+  {"hostname": "192.0.2.14", "username": "labuser", "password": "change-me"},
+  {"hostname": "192.0.2.15", "username": "labuser", "password": "change-me"},
+  {"hostname": "192.0.2.16", "username": "labuser", "password": "change-me"}
+]
